@@ -1,0 +1,16 @@
+TALPROMPTER – installerbar webbapp (PWA)
+
+Filer: index.html, manifest.webmanifest, sw.js, icon-*.png
+Appen måste ligga på en https-adress för att kunna installeras och fungera offline.
+
+Enklast: GitHub Pages
+1. Skapa ett nytt publikt repo på github.com, t.ex. "talprompter".
+2. Ladda upp alla filer i den här mappen (Add file > Upload files).
+3. Settings > Pages > Source: "Deploy from a branch", Branch: main, / (root). Spara.
+4. Efter någon minut finns appen på https://<ditt-användarnamn>.github.io/talprompter/
+5. Öppna adressen i Chrome på surfplattan > meny (⋮) > "Installera app" / "Lägg till på startskärmen".
+
+Därefter startar den från ikonen, i helskärm, och fungerar utan internet.
+Manus och inställningar sparas på enheten.
+
+Testa på datorn: kör "python3 -m http.server 8000" i mappen och öppna http://localhost:8000
